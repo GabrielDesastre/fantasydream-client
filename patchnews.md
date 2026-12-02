@@ -2,7 +2,7 @@
 
 ## Versão 1.0.20 - 02/12/2026
 
-### 🐛 Correções
+### 🔧 Correções
 - **Expert PvP**: o painel de modos de PvP (Dove, White Hand, Yellow Hand e Red Fist) voltou a aparecer nos servidores com Expert PvP ativo, e o modo escolhido agora é enviado ao servidor
 
 ## Versão 1.0.19 - 13/11/2026
